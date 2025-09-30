@@ -1,0 +1,152 @@
+/* curriculum.css - versión corregida */
+/* IMPORTANTE: @import debe ir al inicio del archivo si lo usas */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+/* Variables de colores y fondos */
+:root{
+  --bg: #f9f9f9;       /* Fondo general */
+  --card: #ffffff;     /* Fondo de las tarjetas/secciones */
+  --accent: #171718;   /* Color acento (header, footer, títulos) */
+  --muted: #eaeaea;    /* Fondo gris claro (habilidades) */
+  --text: #333333;     /* Color de texto principal */
+}
+
+/* Reset de márgenes, paddings y box-sizing */
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Estilos generales del body */
+body{
+  font-family: 'Montserrat', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* ================= HEADER ================= */
+header.header{
+  text-align: center;
+  background: linear-gradient(135deg, var(--accent), #333333); /* Degradado diagonal */
+  color: #fff;
+  padding: 40px 20px;
+}
+
+/* Título principal */
+header h1{
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* Rol profesional debajo del nombre */
+header .role{
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+/* Contacto en el header */
+header .contact{
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+/* ================= SECCIONES ================= */
+section{
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Títulos de sección */
+section h2{
+  margin-bottom: 15px;
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 6px;
+  font-size: 24px;
+}
+
+/* ================= TARJETAS (educación / referencias) ================= */
+.edu-card, .ref-card{
+  background: #f6f6f6;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 8px;
+}
+
+/* ================= HABILIDADES ================= */
+.skills ul{
+  list-style: none; /* Quita viñetas */
+  padding-left: 0;
+}
+
+.skills ul li{
+  background: var(--muted);
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 6px;
+  /* Animación al hover (color y movimiento) */
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+/* Efecto hover sobre cada habilidad */
+.skills ul li:hover{
+  background-color: #dcdcdc;
+  transform: translateY(-3px); /* Se eleva un poco */
+}
+
+/* ================= IDIOMAS ================= */
+.languages p{
+  font-weight: 700;
+}
+
+/* ================= FOOTER ================= */
+footer.footer{
+  text-align: center;
+  padding: 18px;
+  margin-top: 30px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 14px;
+  border-radius: 8px 8px 0 0; /* Bordes redondeados arriba */
+}
+
+/* ================= LINKS Y RESPONSIVIDAD ================= */
+a { 
+  color: inherit; 
+  text-decoration: none; 
+}
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 600px){
+  header h1 { font-size: 28px; }
+  section { margin: 20px 12px; padding: 16px; }
+}
+
+/* ================= FOTO DE PERFIL ================= */
+.profile-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+/* Imagen circular con sombra y borde */
+.profile-pic {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #fff;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease;
+}
+
+/* Efecto zoom en hover */
+.profile-pic:hover {
+    transform: scale(1.08);
+}
